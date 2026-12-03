@@ -145,5 +145,19 @@ hr.section-divider {
   }
 }
 
+/* Lists: figure to the left of the title and links; below them on narrow screens */
+.archive__item--figure {
+  @include breakpoint($medium) {
+    display: grid;
+    grid-template-columns: minmax(0, 9fr) minmax(0, 11fr);
+    column-gap: 1.4em;
+    align-items: start;
+
+    .archive__item-text { grid-column: 2; grid-row: 1; }
+
+    .research-figure { grid-column: 1; grid-row: 1; margin: 0.3em 0 0; }
+  }
+}
+
 /* The GitHub mark is near-black by default; follow the text colour instead */
 .author__urls .fa-github { color: var(--global-text-color) !important; }
