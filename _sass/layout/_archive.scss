@@ -90,23 +90,6 @@
   }
 }
 
-.research-figure {
-  display: block;
-  max-width: 600px;
-  margin: 0.8em 0;
-
-  img {
-    width: 100%;
-    background: #fff;
-    border-radius: $border-radius;
-  }
-
-  figcaption {
-    color: var(--global-text-color);
-    font-size: $type-size-6;
-  }
-}
-
 .archive__item-abstract {
   margin-top: 0.1em;
   margin-bottom: 0.1em;

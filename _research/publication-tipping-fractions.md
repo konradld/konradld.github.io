@@ -10,7 +10,7 @@ venue: 'Working paper'
 paperurl: '/files/jmp.pdf'
 supplementurl: '/files/jmp-supplement.pdf'
 bibtexurl: '/bib/tipping-fractions.txt'
-figure: '/images/research/tipping-fractions-fig1.svg'
+figure: 'figures/tipping-fig1.svg'
 figurealt: 'Step curve of the drop in the adjusted Mindspark math gain against the excluded share. Halving the gain takes 5.79% (95% interval 3.36–8.60%), erasing it takes 14.39%; the loss benchmark is 13.6%.'
 figurecaption: 'Tipping shares for the adjusted Mindspark math gain. The step curve shows the largest drop in the adjusted math gain (in baseline standard deviations) from excluding a given share with the reference adjustments held fixed. Dots mark the first steps that halve the gain (31 students) or bring it to zero or below (77 of 535). Horizontal segments give 95% intervals for the population tipping fractions, and the dashed line marks the loss benchmark.'
 ---

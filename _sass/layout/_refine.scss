@@ -1,0 +1,139 @@
+/* ==========================================================================
+   TYPOGRAPHY AND PROPORTIONS
+   Imported last. Charter matches the typeface of the papers and figures.
+   ========================================================================== */
+
+@each $file, $weight, $style in
+  ("Roman", 400, normal), ("Italic", 400, italic),
+  ("Bold", 700, normal), ("BoldItalic", 700, italic) {
+  @font-face {
+    font-family: "XCharter";
+    src: url("../fonts/xcharter/XCharter-#{$file}.woff2") format("woff2");
+    font-weight: $weight;
+    font-style: $style;
+    font-display: swap;
+  }
+}
+
+:root {
+  --fig-main: #007a7a;
+  --fig-alt: #800080;
+}
+
+html[data-theme="dark"],
+html[data-theme="party"] {
+  --fig-main: #5ccfca;
+  --fig-alt: #d79ae0;
+}
+
+html { font-size: 16px; }
+
+@include breakpoint($medium) {
+  html { font-size: 17px; }
+}
+
+body { font-weight: 400; line-height: 1.55; }
+
+h1, h2, h3, h4, h5, h6 { font-weight: 700; line-height: 1.25; }
+
+/* Header and footer */
+.masthead__inner-wrap { padding-top: 0.35em; padding-bottom: 0.35em; }
+.masthead__menu-item { font-size: 1rem; }
+.page__footer { border-top: 1px solid var(--global-border-color); }
+
+/* Main column: one comfortable measure on every page */
+#main { max-width: 1120px; }
+
+.page__title { font-size: 1.65rem; margin-bottom: 0.8em; }
+
+.page__content,
+.archive {
+  h1 { font-size: 1.65rem; margin: 0 0 0.8em; }
+  h2 { font-size: 1.2rem; margin: 2em 0 0.4em; padding-bottom: 0.3em; }
+  p, li { line-height: 1.6; }
+}
+
+.page__content { max-width: 40rem; }
+
+.page__content a[href^="mailto:"] { white-space: nowrap; }
+
+.page__content a { text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+
+/* Sidebar */
+.sidebar {
+  .author__name { font-size: 1.1rem; }
+  p, li { font-size: 0.82rem; }
+  .author__bio { color: var(--global-text-color-light); }
+}
+
+.author__avatar img {
+  @include breakpoint($large) {
+    max-width: 160px;
+    padding: 0;
+    border: 0;
+  }
+}
+
+/* Research and teaching lists */
+hr.section-divider {
+  height: 1px;
+  background-color: var(--global-border-color);
+  margin: 0 0 0.4em;
+}
+
+.archive__item { padding: 0.55em 0; margin: 0; }
+
+.list__item { border-bottom: 1px solid var(--global-border-color); padding: 0; margin: 0; }
+
+.list__item:last-child,
+.list__item:last-child .archive__item { border-bottom: none; }
+
+.page__content .archive__item-title,
+.archive__item-title {
+  font-size: 1.05rem;
+  font-weight: 400;
+  line-height: 1.4;
+  margin: 0 0 0.25em;
+}
+
+.archive__item-title > a:first-child { font-weight: 700; text-decoration: none; }
+.archive__item-title > a:first-child:hover { text-decoration: underline; }
+
+.archive__item-authors,
+.archive__item-title em { font-weight: 400; }
+
+.archive__item-authors,
+.archive__item-year,
+.archive__item-title em { font-size: 0.94rem; }
+
+.archive__item-title em { color: var(--global-text-color-light); }
+
+.archive__item-abstract summary { font-size: 0.88rem; }
+.archive__item-excerpt { font-size: 0.94rem; }
+
+.archive__item-citation {
+  p { font-size: 0.88rem; margin: 0.15em 0 0; }
+  a { text-decoration: none; }
+  a:hover { text-decoration: underline; }
+}
+
+/* Figures: no box, drawn straight onto the page background */
+.research-figure {
+  display: block;
+  max-width: 40rem;
+  margin: 1.2em 0 0.8em;
+  color: var(--global-text-color);
+
+  svg { display: block; margin: 0 auto; overflow: visible; }
+
+  figcaption {
+    font-family: $global-font-family;
+    font-size: 0.88rem;
+    line-height: 1.5;
+    color: var(--global-text-color-light);
+    margin-top: 0.8em;
+  }
+}
+
+/* The GitHub mark is near-black by default; follow the text colour instead */
+.author__urls .fa-github { color: var(--global-text-color) !important; }

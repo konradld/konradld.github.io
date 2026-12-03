@@ -1,4 +1,4 @@
 <figure class="research-figure">
-  <img src="{{ base_path }}{{ include.item.figure }}" alt="{{ include.item.figurealt | escape }}">
-  <figcaption><strong>Figure 1:</strong> {{ include.item.figurecaption }}</figcaption>
+  {% include {{ include.item.figure }} alt=include.item.figurealt %}
+  <figcaption><strong>Figure 1.</strong> {{ include.item.figurecaption }}</figcaption>
 </figure>

@@ -39,25 +39,7 @@
 
     "vendor/font-awesome/fontawesome",
     "vendor/font-awesome/solid",
-    "vendor/font-awesome/brands"
+    "vendor/font-awesome/brands",
+
+    "layout/refine"
 ;
-
-.archive__item {
-  padding-bottom: 0.25em;
-  margin-bottom: 0.25em;
-}
-
-/* Remove border from last item */
-.list__item:last-child .archive__item {
-  border-bottom: none;
-}
-
-/* Font weights: regular text everywhere; links, list items and spans inherit
- * the weight of the text around them. */
-body {
-  font-weight: 400;
-}
-
-h1, h2, h3, h4, h5, h6 {
-  font-weight: 600;
-}

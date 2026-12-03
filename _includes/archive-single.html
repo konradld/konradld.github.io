@@ -36,16 +36,16 @@
         </a>
       {% else %}
         <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a>
-      {% endif %}.
+      {% endif %}
 
       {% if post.authors %}
-        <span class="archive__item-authors" itemprop="author">
+        <br><span class="archive__item-authors" itemprop="author">
           {{ post.authors | markdownify | remove: '<p>' | remove: '</p>' }}
         </span>
       {% endif %}
 
       {% if post.date %}
-        ({{ post.date | date: "%Y" }})
+        <span class="archive__item-year">({{ post.date | date: "%Y" }})</span>
       {% endif %}
 
       {% if post.venue %}
