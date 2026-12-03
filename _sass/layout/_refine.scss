@@ -116,8 +116,6 @@ hr.section-divider {
 
 .archive__item-title em { color: var(--global-text-color-light); }
 
-.archive__item-abstract summary { font-size: 0.88rem; }
-.archive__item-excerpt { font-size: 0.94rem; }
 
 .archive__item-citation {
   p { font-size: 0.88rem; margin: 0.15em 0 0; }
@@ -143,6 +141,17 @@ hr.section-divider {
 
     p { font-size: inherit; margin: 0.3em 0 0; }
   }
+}
+
+/* Dropdowns (abstract, figure description): compact */
+details.archive__item-abstract {
+  margin: 0;
+
+  summary { font-size: 0.82rem; line-height: 1.3; margin: 0; padding: 0.05em 0; }
+
+  p { font-size: 0.84rem; line-height: 1.4; margin: 0.25em 0 0.4em; }
+
+  p:empty { display: none; }
 }
 
 /* Lists: figure to the right of the title and links; below them on narrow screens */
