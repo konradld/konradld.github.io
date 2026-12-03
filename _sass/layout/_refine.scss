@@ -145,17 +145,17 @@ hr.section-divider {
   }
 }
 
-/* Lists: figure to the left of the title and links; below them on narrow screens */
+/* Lists: figure to the right of the title and links; below them on narrow screens */
 .archive__item--figure {
   @include breakpoint($medium) {
     display: grid;
-    grid-template-columns: minmax(0, 9fr) minmax(0, 11fr);
+    grid-template-columns: minmax(0, 11fr) minmax(0, 9fr);
     column-gap: 1.4em;
     align-items: start;
 
-    .archive__item-text { grid-column: 2; grid-row: 1; }
+    .archive__item-text { grid-column: 1; grid-row: 1; }
 
-    .research-figure { grid-column: 1; grid-row: 1; margin: 0.3em 0 0; }
+    .research-figure { grid-column: 2; grid-row: 1; margin: 0.3em 0 0; }
   }
 }
 

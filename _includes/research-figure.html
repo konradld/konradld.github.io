@@ -1,9 +1,8 @@
 <figure class="research-figure">
   {% include {{ include.item.figure }} alt=include.item.figurealt %}
+  {% unless include.nocaption %}
   <figcaption>
-    <details class="archive__item-abstract">
-      <summary>Figure description</summary>
-      <p>{{ include.item.figurecaption }}</p>
-    </details>
+    {% include figure-description.html item=include.item %}
   </figcaption>
+  {% endunless %}
 </figure>

@@ -81,6 +81,10 @@
     {% assign paper_link_text = "Download Paper" %}
     {% if post.category == 'software' %}{% assign paper_link_text = "Check out GitHub" %}{% endif %}
 
+    {% if post.figure %}
+      {% include figure-description.html item=post %}
+    {% endif %}
+
         <div class="archive__item-citation">
     {% assign has_links = false %}
     {% if post.paperurl or post.slidesurl or post.supplementurl or post.bibtexurl or post.repo_url %}
@@ -128,7 +132,7 @@
     </div>
 
     {% if post.figure %}
-      {% include research-figure.html item=post %}
+      {% include research-figure.html item=post nocaption=true %}
     {% endif %}
   </article>
 </div>
