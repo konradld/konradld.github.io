@@ -124,14 +124,16 @@ hr.section-divider {
   margin: 1.2em 0 0.8em;
   color: var(--global-text-color);
 
-  svg { display: block; margin: 0 auto; overflow: visible; }
+  svg { display: block; margin: 0; overflow: visible; }
 
   figcaption {
     font-family: $global-font-family;
     font-size: 0.88rem;
     line-height: 1.5;
     color: var(--global-text-color-light);
-    margin-top: 0.8em;
+    margin-top: 0.5em;
+
+    p { font-size: inherit; margin: 0.3em 0 0; }
   }
 }
 

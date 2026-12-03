@@ -1,4 +1,9 @@
 <figure class="research-figure">
   {% include {{ include.item.figure }} alt=include.item.figurealt %}
-  <figcaption><strong>Figure 1.</strong> {{ include.item.figurecaption }}</figcaption>
+  <figcaption>
+    <details class="archive__item-abstract">
+      <summary>Figure 1 description</summary>
+      <p>{{ include.item.figurecaption }}</p>
+    </details>
+  </figcaption>
 </figure>

@@ -85,10 +85,6 @@
     {% endif %}
 
         <div class="archive__item-citation">
-    {% if post.citation %}
-      <p>Recommended citation: {{ post.citation }}</p>
-    {% endif %}
-
     {% assign has_links = false %}
     {% if post.paperurl or post.slidesurl or post.supplementurl or post.bibtexurl or post.repo_url %}
       {% assign has_links = true %}
