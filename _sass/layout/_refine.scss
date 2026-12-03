@@ -74,6 +74,14 @@ h1, h2, h3, h4, h5, h6 { font-weight: 700; line-height: 1.25; }
   }
 }
 
+/* A little more room between the sidebar and the main column */
+.page,
+.archive {
+  @include breakpoint($large) {
+    @include prefix(0.75 of 12);   /* template default: 0.5 */
+  }
+}
+
 /* Research and teaching lists */
 hr.section-divider {
   height: 1px;
