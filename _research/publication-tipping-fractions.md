@@ -16,8 +16,8 @@ figurecaption: 'Tipping shares for the adjusted Mindspark math gain (Muralidhara
 ---
 **Abstract:** How much selective loss would it take to overturn a regression conclusion? We develop inference for the population tipping fraction---the smallest population share whose selective loss overturns that conclusion with the reference adjustments held fixed. Ranking observations by their signed support for the conclusion gives the exact sample deletion count, and interpolation estimates the population share. We construct confidence intervals by testing the remaining support at candidate loss shares, jointly accounting for the fitted reference adjustments and any coefficient floor estimated from the data. In Mindspark, excluding 31 of 535 assessed students cuts the estimated math gain by at least half. The 95% interval for the halving share, [3.36--8.60%], lies entirely below the 13.6% loss benchmark---adverse loss of that size would halve the population math gain.
 
+{% include research-figure.html item=page %}
+
 **Status:** Working paper (December 2026)
 
 **Co-author:** [Nikolas Kuschnig](https://www.kuschnig.eu/)
-
-{% include research-figure.html item=page %}
