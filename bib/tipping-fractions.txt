@@ -2,7 +2,7 @@
   title        = {Tipping Fractions for Regression Conclusions},
   author       = {Konrad, Lucas D. and Kuschnig, Nikolas},
   year         = {2026},
-  month        = nov,
+  month        = dec,
   note         = {Working paper},
   url          = {https://lucaskonrad.eu/files/jmp.pdf}
 }
