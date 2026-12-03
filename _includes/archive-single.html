@@ -80,6 +80,10 @@
     {% assign paper_link_text = "Download Paper" %}
     {% if post.category == 'software' %}{% assign paper_link_text = "Check out GitHub" %}{% endif %}
 
+    {% if post.figure %}
+      {% include research-figure.html item=post %}
+    {% endif %}
+
         <div class="archive__item-citation">
     {% if post.citation %}
       <p>Recommended citation: {{ post.citation }}</p>
