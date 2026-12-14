@@ -67,10 +67,12 @@ h1, h2, h3, h4, h5, h6 { font-weight: 700; line-height: 1.25; }
 }
 
 .author__avatar img {
+  /* thin ring separates the white photo from the off-white page */
+  border: 1px solid var(--global-border-color);
+
   @include breakpoint($large) {
     max-width: 160px;
     padding: 0;
-    border: 0;
   }
 }
 
