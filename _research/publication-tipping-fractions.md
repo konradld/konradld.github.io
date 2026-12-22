@@ -6,8 +6,8 @@ permalink: /publication/2026-tipping-fractions
 excerpt: 'How much selective loss would it take to overturn a regression conclusion? We develop inference for the population tipping fraction, the smallest population share whose selective loss overturns that conclusion.'
 authors: "Konrad,&nbsp;L.D., [Kuschnig,&nbsp;N.](https://www.kuschnig.eu/)"
 date: 2026-11-24
-venue: 'Working paper'
-paperurl: '/files/jmp.pdf'
+venue: 'arXiv (pre-print)'
+paperurl: 'https://arxiv.org/abs/2612.31775'
 supplementurl: '/files/jmp-supplement.pdf'
 bibtexurl: '/bib/tipping-fractions.txt'
 figure: 'figures/tipping-fig1.svg'
